@@ -41,12 +41,12 @@ export default function Hero() {
             <span className="fx-sello"><span className="text-white/45">WhatsApp:</span> <i className="fx-punto" /> Atención 24 h</span>
           </div>
 
-          <h1 className="fx-titular mt-6" aria-label="Tu equipo no necesita más tareas. Necesita fluidez.">
-            <span className="block text-white/55"><Escrito texto="Tu equipo no necesita" inicio={0.65} paso={0.031} /> <br className="hidden sm:block" /><Escrito texto="más tareas." inicio={1.33} paso={0.027} /></span>
-            <span className="block text-white"><Escrito texto="Necesita fluidez." inicio={1.55} paso={0.034} /></span>
+          <h1 className="fx-titular mt-6" aria-label="Automatización de flujos de trabajo para empresas. Menos tareas, más fluidez.">
+            <span className="block text-white/55"><Escrito texto="Automatización de flujos" inicio={0.65} paso={0.031} /> <br className="hidden sm:block" /><Escrito texto="de trabajo para empresas." inicio={1.45} paso={0.027} /></span>
+            <span className="block text-white"><Escrito texto="Menos tareas, más fluidez." inicio={2.2} paso={0.034} /></span>
           </h1>
 
-          <p className="fx-entra mt-6 max-w-[500px] text-[16px] leading-relaxed text-white/60 md:text-[18px]" style={{ animationDelay: "1.5s" }}>
+          <p className="fx-entra mt-6 max-w-[500px] text-[16px] leading-relaxed text-white/60 md:text-[18px]" style={{ animationDelay: "2.6s" }}>
             Convertimos las tareas que se repiten cada día en flujos claros, conectados y fáciles de seguir.
           </p>
 
