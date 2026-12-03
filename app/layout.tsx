@@ -26,6 +26,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
+  alternates: { canonical: "./" },
+  twitter: { card: "summary_large_image", images: ["/og-compartir.png"] },
   openGraph: {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
@@ -33,6 +35,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: "es_ES",
     type: "website",
+    images: [{ url: "/og-compartir.png", width: 1200, height: 630, alt: "FlujoPro: automatización de flujos de trabajo para empresas" }],
   },
 };
 
