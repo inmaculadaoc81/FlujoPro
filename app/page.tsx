@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { ArrowRight, Plus, MapPin, Clock, Phone, MessageCircle, Star } from "lucide-react";
 import Reserva from "@/components/Reserva";
@@ -44,6 +45,9 @@ function Tarjeta({ titulo, texto, children, className = "", delay = 0 }: { titul
     </Reveal>
   );
 }
+
+// La canónica «./» del layout salía como /index en la portada de esta web: aquí se fija la de la portada.
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
