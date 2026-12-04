@@ -510,3 +510,8 @@ body:has(#inicio) .fx-cabecera { animation: fx-baja .55s cubic-bezier(.22,.7,.25
 #n8n-chat .chat-window-toggle { background: #2f4ef0 !important; }
 #n8n-chat .chat-header { background: #26272c !important; color: #fff !important; }
 #n8n-chat .chat-window { max-width: calc(100vw - 40px); max-height: min(70vh, 650px); }
+
+/* Portada: tarjetas de contacto y marco de cristal del calendario */
+.fx-tarjeta { display: flex; align-items: center; gap: 12px; height: 100%; padding: 10px 14px 10px 10px; border: 1px solid rgba(255,255,255,.12); border-radius: 10px; background: rgba(9,13,44,.86); backdrop-filter: blur(12px); font-size: 14px; font-weight: 500; color: rgba(255,255,255,.92); transition: transform .25s, background .25s, border-color .25s; }
+a.fx-tarjeta:hover { transform: translateY(-2px); background: rgba(24,32,84,.92); border-color: rgba(160,190,255,.45); }
+.fx-cristal { padding: 6px; border: 1px solid rgba(255,255,255,.16); border-radius: 16px; background: rgba(8,12,44,.78); backdrop-filter: blur(18px) saturate(1.2); box-shadow: 0 30px 90px rgba(6,14,110,.55), inset 0 1px 0 rgba(255,255,255,.12); }
