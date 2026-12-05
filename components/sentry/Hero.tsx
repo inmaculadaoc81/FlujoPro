@@ -29,7 +29,7 @@ function Escrito({ texto, inicio, paso }: { texto: string; inicio: number; paso:
   );
 }
 
-const WA = "https://api.whatsapp.com/send?phone=34623201011&text=Hola%2C%20FlujoPro.%20Quiero%20automatizar%20un%20proceso.";
+const WA = "https://api.whatsapp.com/send?phone=34696660598&text=Hola%2C%20FlujoPro.%20Quiero%20automatizar%20un%20proceso.";
 const RESENAS = "https://maps.app.goo.gl/NbdVhk4eLpygfeV88";
 const MAPA = "https://maps.google.com/?q=Calle+Blasco+de+Garay+63+Chamberí+Madrid";
 
