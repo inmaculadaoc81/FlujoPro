@@ -1,5 +1,5 @@
 import { MapPin, Clock, Phone, MessageCircle, Star } from "lucide-react";
-import Reserva from "@/components/Reserva";
+import FormularioPortada from "@/components/FormularioPortada";
 import HeroBloque from "./HeroBloque";
 
 const HERRAMIENTAS = [
@@ -67,7 +67,7 @@ export default function Hero() {
           </h1>
 
           <p className="fx-entra mt-5 max-w-[420px] text-[15.5px] leading-relaxed text-white/60" style={{ animationDelay: "1.4s" }}>
-            Reserva una llamada gratuita de 30 minutos y vemos qué proceso puedes automatizar.
+            Escríbenos o reserva una llamada gratuita de 30 minutos y vemos qué proceso puedes automatizar.
           </p>
 
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -86,7 +86,7 @@ export default function Hero() {
         </div>
 
         <div className="fx-entra fx-cristal" style={{ animationDelay: "1.2s" }}>
-          <Reserva oscuro />
+          <FormularioPortada cita="#agendar" privacidad="/politica-de-privacidad" />
         </div>
       </div>
 

@@ -10,12 +10,12 @@ const CORREO_RE = /^[^\s@"(),:;<>[\]\\]+@[^\s@"(),:;<>[\]\\]+\.[a-z]{2,}$/i;
 
 const limpio = (v: unknown, max = 4000) => String(v ?? "").replace(/[<>]/g, "").trim().slice(0, max);
 
-async function viaKelatos(asunto: string, texto: string, responderA: string): Promise<boolean> {
+async function viaKelatos(asunto: string, texto: string, responderA: string, extra: object): Promise<boolean> {
   try {
     const r = await fetch(RELAY_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ sitio: "flujopro", nombre_sitio: "FlujoPro", asunto, texto, responder_a: responderA }),
+      body: JSON.stringify({ sitio: "flujopro", nombre_sitio: "FlujoPro", asunto, texto, responder_a: responderA, ...extra }),
       signal: AbortSignal.timeout(15_000),
     });
     const j = (await r.json().catch(() => ({}))) as { ok?: boolean };
@@ -32,11 +32,15 @@ export async function POST(req: Request) {
     const ts = Number(b.ts);
     if (!ts || Date.now() - ts < 2000) return Response.json({ ok: true });
     const nombre = limpio(b.nombre, 120), empresa = limpio(b.empresa, 160), email = limpio(b.email, 180), telefono = limpio(b.telefono, 60), mensaje = limpio(b.mensaje);
-    if (!nombre || !empresa || !email || !telefono || !mensaje || !CORREO_RE.test(email)) return Response.json({ ok: false }, { status: 400 });
+    if (!nombre || !email || !mensaje || !CORREO_RE.test(email)) return Response.json({ ok: false }, { status: 400 });
 
     const asunto = "Nueva consulta - FlujoPro Automatización de Flujos de Trabajo";
-    const texto = `Nombre: ${nombre}\nEmpresa: ${empresa}\nEmail: ${email}\nTeléfono: ${telefono}\n\n${mensaje}`;
-    if (!(await viaKelatos(asunto, texto, email))) {
+    const texto = [`Nombre: ${nombre}`, empresa && `Empresa: ${empresa}`, `Email: ${email}`, telefono && `Teléfono: ${telefono}`, b.novedades === true && "Acepta recibir novedades: SÍ"].filter(Boolean).join("\n") + `\n\n${mensaje}`;
+    const extra = {
+      ip: (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim(),
+      contacto: { nombre, mensaje, telefono, empresa, novedades: b.novedades === true },
+    };
+    if (!(await viaKelatos(asunto, texto, email, extra))) {
       const transporte = nodemailer.createTransport({
         host: process.env.SMTP_HOST,
         port: Number(process.env.SMTP_PORT || 465),
