@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function EliminacionDeDatos() {
   return (
-    <main style={{ paddingTop: 96, paddingBottom: "5rem", minHeight: "100vh", background: "#fff" }}>
+    <main style={{ paddingTop: 144, paddingBottom: "5rem", minHeight: "100vh", background: "#fff" }}>
       <div style={{ maxWidth: 760, margin: "0 auto", padding: "0 1.5rem", fontFamily: "var(--font-poppins)" }}>
         <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", fontSize: "0.82rem", color: "#6d28d9", textDecoration: "none", marginBottom: "2.5rem" }}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>

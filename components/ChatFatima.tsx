@@ -14,7 +14,7 @@ export default function ChatFatima() {
             webhookConfig: { method: 'POST', headers: {} },
             target: '#n8n-chat', mode: 'window', chatInputKey: 'chatInput', chatSessionKey: 'sessionId',
             showWelcomeScreen: true, defaultLanguage: 'es',
-            initialMessages: ['Buenas tardes 👋 Soy Fátima, asistente de FlujoPro. ¿Qué proceso te gustaría automatizar?'],
+            initialMessages: ['Buenas tardes 👋 Soy Fátima, asistente de FlujoPro. ¿Quieres un agente que atienda las llamadas de tu empresa?'],
             i18n: { es: { title: 'FlujoPro', subtitle: 'Asistente virtual', footer: '', getStarted: 'INICIAR CONVERSACIÓN', inputPlaceholder: 'Escribe tu mensaje...' } },
           });
         `}

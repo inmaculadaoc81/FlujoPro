@@ -10,33 +10,26 @@ const X = () => <svg width="17" height="17" viewBox="0 0 24 24" fill="currentCol
 export default function Footer() {
   const col = (titulo: string, items: [string, string][]) => (
     <div>
-      <h3 className="text-[14px] font-medium text-white">{titulo}</h3>
-      <ul className="mt-5 space-y-3.5 text-[14px] text-white/65">
-        {items.map(([t, h]) => <li key={t}><Link href={h} className="transition hover:text-white">{t}</Link></li>)}
+      <h3 className="text-[13px] text-[#8a909e]">{titulo}</h3>
+      <ul className="mt-4 space-y-3 text-[14px]">
+        {items.map(([t, h]) => <li key={t}><Link href={h} className="hover:underline">{t}</Link></li>)}
       </ul>
     </div>
   );
   return (
-    <footer className="fx-pie relative overflow-hidden">
-      <div className="fp-hatch" />
-      <div className="relative mx-auto max-w-[1320px] overflow-hidden">
-        <div className="fp-hatch-line grid gap-10 px-5 pb-8 pt-16 md:grid-cols-[1.2fr_2fr] md:px-9">
-          <div className="flex items-start gap-2.5">
-            <Marca size={28} />
-            <span className="text-[22px] tracking-[-0.03em] text-white">FlujoPro</span>
-          </div>
+    <footer className="av-caja pt-16 pb-3">
+      <div className="av-pie">
+        <div className="grid gap-10 md:grid-cols-[1fr_2fr]">
+          <p className="av-serif text-[30px] leading-none">Agentes de voz</p>
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
-            {col("Soluciones", [["Resumen", "/#servicios"], ["Casos de uso", "/#casos"], ["Cómo funciona", "/#como-funciona"]])}
-            {col("Empresa", [["Preguntas", "/#preguntas"], ["Ubicación", "/#ubicacion"], ["Agendar cita", "/#agendar"], ["Blog", "/blog"]])}
+            {col("Producto", [["Ejemplos", "/#ejemplos"], ["Qué hace", "/#funciones"], ["Cómo funciona", "/#como-funciona"]])}
+            {col("Empresa", [["Preguntas", "/#preguntas"], ["Ubicación", "/#ubicacion"], ["Agendar demo", "/#agendar"], ["Blog", "/blog"]])}
             {col("Legal", [["Privacidad", "/politica-de-privacidad"], ["Términos", "/terminos"], ["Eliminar datos", "/eliminacion-de-datos"]])}
           </div>
         </div>
-        <div className="pointer-events-none select-none px-5 pt-6 md:px-9" aria-hidden>
-          <div className="fp-watermark text-center text-[18vw] font-medium leading-[0.9] tracking-[-0.06em] md:text-[15rem]">FlujoPro</div>
-        </div>
-        <div className="-mt-16 flex flex-wrap items-center justify-between gap-4 px-5 pb-8 pt-4 text-[14px] text-white md:-mt-24 md:px-9">
+        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#dfe1e6] pt-6 text-[13.5px] text-[#565d6d]">
           <span>© {new Date().getFullYear()} FlujoPro. Todos los derechos reservados.</span>
-          <div className="flex items-center gap-5 text-white">
+          <div className="flex items-center gap-5">
             <a href="https://www.instagram.com/n8n.labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Ig /></a>
             <a href="https://www.facebook.com/profile.php?id=61560356115236" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><Fb /></a>
             <a href="https://www.youtube.com/@n8nlabs_madrid" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><Yt /></a>
@@ -44,6 +37,7 @@ export default function Footer() {
             <a href="https://x.com/N8nLabs" target="_blank" rel="noopener noreferrer" aria-label="X"><X /></a>
           </div>
         </div>
+        <div className="av-marca-agua" aria-hidden><Marca size={150} /><span>FlujoPro</span></div>
       </div>
     </footer>
   );

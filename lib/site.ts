@@ -3,8 +3,8 @@
 
 export const SITE_URL = "https://automatizacionflujostrabajo.com";
 export const SITE_NAME = "FlujoPro";
-export const SITE_TITLE = "FlujoPro | Automatización de flujos de trabajo para empresas";
-export const SITE_DESCRIPTION = "Automatizamos flujos de trabajo para que tu equipo deje de repetir tareas y conecte sus herramientas. FlujoPro, Madrid y toda España.";
+export const SITE_TITLE = "FlujoPro | Agentes de llamadas con IA para empresas";
+export const SITE_DESCRIPTION = "Implantamos en tu empresa agentes de voz con IA que atienden llamadas, reservan citas y avisan a tu equipo. FlujoPro, Madrid y toda España.";
 
 export const BUSINESS = {
   name: SITE_NAME,

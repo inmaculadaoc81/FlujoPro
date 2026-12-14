@@ -32,7 +32,7 @@ export default function FormularioContacto() {
     <form id="contacto" onSubmit={enviar} className="fp-card grid gap-3 p-6 sm:grid-cols-2">
       <div className="sm:col-span-2">
         <h3 className="text-[19px] font-semibold tracking-tight">¿Prefieres escribirnos?</h3>
-        <p className="mt-1 text-[14px] text-[#6f7384]">Cuéntanos qué proceso quieres automatizar y te respondemos.</p>
+        <p className="mt-1 text-[14px] text-[#6f7384]">Cuéntanos qué llamadas recibe tu empresa y te respondemos.</p>
       </div>
       {/* Campo trampa para robots: las personas no lo ven */}
       <input type="text" name="website" autoComplete="off" tabIndex={-1} aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 opacity-0" />
@@ -40,7 +40,7 @@ export default function FormularioContacto() {
       <input name="telefono" type="tel" required maxLength={60} placeholder="Teléfono" aria-label="Teléfono" className={CAMPO} />
       <input name="email" type="email" required maxLength={180} placeholder="Correo electrónico" aria-label="Correo electrónico" className={CAMPO} />
       <input name="empresa" required maxLength={160} placeholder="Empresa" aria-label="Empresa" className={CAMPO} />
-      <textarea name="mensaje" required maxLength={4000} rows={4} placeholder="¿Qué proceso te gustaría automatizar? ¿Desde cuándo te da problemas? ¿Para cuándo lo necesitas?" aria-label="Tu consulta" className={`${CAMPO} sm:col-span-2`} />
+      <textarea name="mensaje" required maxLength={4000} rows={4} placeholder="¿Quién os llama y para qué? ¿Cuántas llamadas se quedan sin contestar? ¿Para cuándo lo necesitas?" aria-label="Tu consulta" className={`${CAMPO} sm:col-span-2`} />
       <label className="flex items-start gap-2 text-[13px] text-[#4d5163] sm:col-span-2">
         <input type="checkbox" required className="mt-0.5 accent-[#2f4ef0]" />
         <span>Acepto la <a href="/politica-de-privacidad" target="_blank" className="font-semibold text-[#c94a12] underline">política de privacidad</a>.</span>

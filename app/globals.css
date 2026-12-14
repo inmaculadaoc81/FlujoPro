@@ -515,3 +515,7 @@ body:has(#inicio) .fx-cabecera { animation: fx-baja .55s cubic-bezier(.22,.7,.25
 .fx-tarjeta { display: flex; align-items: center; gap: 12px; height: 100%; padding: 10px 14px 10px 10px; border: 1px solid rgba(255,255,255,.12); border-radius: 10px; background: rgba(9,13,44,.86); backdrop-filter: blur(12px); font-size: 14px; font-weight: 500; color: rgba(255,255,255,.92); transition: transform .25s, background .25s, border-color .25s; }
 a.fx-tarjeta:hover { transform: translateY(-2px); background: rgba(24,32,84,.92); border-color: rgba(160,190,255,.45); }
 .fx-cristal { padding: 6px; border: 1px solid rgba(255,255,255,.16); border-radius: 16px; background: rgba(8,12,44,.78); backdrop-filter: blur(18px) saturate(1.2); box-shadow: 0 30px 90px rgba(6,14,110,.55), inset 0 1px 0 rgba(255,255,255,.12); }
+
+/* Sección «Ejemplos»: hueco de un vídeo que todavía no está subido */
+.fx-video-vacio { display: flex; height: 100%; width: 100%; flex-direction: column; align-items: center; justify-content: center; gap: 14px; font-size: 13px; color: rgba(255,255,255,.7); background: radial-gradient(90% 120% at 100% 110%, #6f9dff 0%, #3d5cfb 28%, rgba(22,34,150,.75) 52%, #010204 82%), #010204; }
+.fx-video-play { display: flex; height: 62px; width: 62px; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.3); border-radius: 99px; color: #fff; background: rgba(255,255,255,.12); }

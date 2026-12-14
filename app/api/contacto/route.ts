@@ -34,7 +34,7 @@ export async function POST(req: Request) {
     const nombre = limpio(b.nombre, 120), empresa = limpio(b.empresa, 160), email = limpio(b.email, 180), telefono = limpio(b.telefono, 60), mensaje = limpio(b.mensaje);
     if (!nombre || !email || !mensaje || !CORREO_RE.test(email)) return Response.json({ ok: false }, { status: 400 });
 
-    const asunto = "Nueva consulta - FlujoPro Automatización de Flujos de Trabajo";
+    const asunto = "Nueva consulta - FlujoPro Agentes de llamadas";
     const texto = [`Nombre: ${nombre}`, empresa && `Empresa: ${empresa}`, `Email: ${email}`, telefono && `Teléfono: ${telefono}`, b.novedades === true && "Acepta recibir novedades: SÍ"].filter(Boolean).join("\n") + `\n\n${mensaje}`;
     const extra = {
       ip: (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim(),

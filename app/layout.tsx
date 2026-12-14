@@ -2,8 +2,9 @@ import ChatFatima from "@/components/ChatFatima";
 import AvisoCookies from "@/components/AvisoCookies";
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Inter_Tight, Geist_Mono } from "next/font/google";
+import { Inter_Tight, Geist_Mono, Instrument_Sans, Instrument_Serif } from "next/font/google";
 import "./globals.css";
+import "./agentes.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Movimiento from "@/components/anim/Movimiento";
@@ -22,6 +23,9 @@ const mono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const texto = Instrument_Sans({ variable: "--font-texto", subsets: ["latin"] });
+const display = Instrument_Serif({ variable: "--font-display", subsets: ["latin"], weight: "400" });
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_TITLE,
@@ -35,7 +39,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: "es_ES",
     type: "website",
-    images: [{ url: "/og-compartir.png", width: 1200, height: 630, alt: "FlujoPro: automatización de flujos de trabajo para empresas" }],
+    images: [{ url: "/og-compartir.png", width: 1200, height: 630, alt: "FlujoPro: agentes de llamadas con IA para empresas" }],
   },
 };
 
@@ -45,7 +49,7 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={`${inter.variable} ${mono.variable} h-full antialiased`}>
+    <html lang="es" className={`${inter.variable} ${mono.variable} ${texto.variable} ${display.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col text-[#26272c]">
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-HLCQMYWSQL"
