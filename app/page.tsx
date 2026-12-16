@@ -1,4 +1,3 @@
-import Resenas from "@/components/Resenas";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Plus, MapPin, Clock, Phone, MessageCircle, Star, UserRound, ListChecks, CalendarClock, ShieldCheck } from "lucide-react";
@@ -134,8 +133,6 @@ export default function Home() {
           </ul>
         </div>
       </section>
-
-      <div className="pt-28"><Resenas /></div>
 
       <section id="preguntas" className="mx-auto max-w-[780px] px-5 pt-28">
         <h2 className="av-h2 mx-auto text-center">Preguntas frecuentes</h2>
